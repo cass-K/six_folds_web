@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edison Javier III - Resume</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ffe4ec, #fff0f5);
+            font-family: Georgia, serif;
+            margin: 0;
+            padding: 30px;
+            color: #663344;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: auto;
+            background-color: #fffafd;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(180, 80, 120, 0.2);
+        }
+
+   
+        .back-button {
+            display: inline-block;
+            background-color: #e75480;
+            color: white;
+            padding: 12px 22px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+            margin-bottom: 25px;
+        }
+
+        .back-button:hover {
+            background-color: #c2185b;
+            transform: translateX(-5px);
+        }
+
+  
+        .profile {
+            text-align: center;
+            padding: 20px;
+            background-color: #ffe4ec;
+            border-radius: 18px;
+        }
+
+        .profile img {
+            width: 190px;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 6px solid #e75480;
+            transition: 0.4s;
+        }
+
+        .profile img:hover {
+            transform: scale(1.08) rotate(3deg);
+        }
+
+        h1 {
+            color: #c2185b;
+            font-size: 32px;
+        }
+
+        .profile p {
+            line-height: 1.8;
+        }
+
+        a {
+            color: #d63384;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: #8e174b;
+        }
+
+      
+        .section {
+            background-color: #fff0f5;
+            padding: 20px;
+            margin-top: 22px;
+            border-left: 6px solid #e75480;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(199, 21, 93, 0.15);
+            background-color: #ffe4ec;
+        }
+
+        h2 {
+            color: white;
+            background-color: #d63384;
+            padding: 12px;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 23px;
+        }
+
+        .section p {
+            line-height: 1.8;
+        }
+
+        /* SKILLS */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            background-color: #e75480;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            background-color: #ad1457;
+            transform: scale(1.08);
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #ad5276;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+
+            .container {
+                padding: 18px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            .profile img {
+                width: 150px;
+                height: 150px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- BACK BUTTON -->
+    <a href="home.html" class="back-button">
+        ← Back to Home Page
+    </a>
+
+  
+    <div class="profile">
+
+        <img src="Edison.jpg.jpg.jpg" alt="Edison Javier III">
+
+        <h1>EDISON JAVIER III</h1>
+
+        <p>
+            <b>Facebook:</b>
+            <a href="https://www.facebook.com/edison.javier.738661"
+               target="_blank">
+                Visit my Facebook
+            </a>
+            <br>
+
+            <b>Location:</b>
+            <a href="https://maps.app.goo.gl/UgrhgBqnuGMou5nU6"
+               target="_blank">
+                View my Location
+            </a>
+        </p>
+
+        <p>
+            <b>Age:</b> 18 <br>
+            <b>Date of Birth:</b> June 19, 2008 <br>
+            <b>Email:</b> edison.yucot0619@gmail.com <br>
+            <b>Address:</b> Binan, Laguna
+        </p>
+
+    </div>
+
+   
+    <div class="section">
+        <h2>CAREER OBJECTIVE</h2>
+
+        <p>
+            I am a responsible college student seeking an
+            experience of work while bringing enthusiasm
+            and strong problem-solving skills when it comes
+            to resolving user issues efficiently.
+        </p>
+    </div>
+
+   
+    <div class="section">
+        <h2>EDUCATIONAL BACKGROUND</h2>
+
+        <p>
+            <b>College</b><br>
+            Polytechnic University of the Philippines
+        </p>
+
+        <p>
+            <b>Senior High School</b><br>
+            Binan City Senior High School West-Campus
+        </p>
+
+        <p>
+            <b>Junior High School</b><br>
+            Binan Secondary School of Applied Academics
+        </p>
+
+        <p>
+            <b>Elementary</b><br>
+            Southville 5 Elementary School (SV5ES)
+        </p>
+    </div>
+
+    
+    <div class="section">
+        <h2>MY SKILLS</h2>
+
+        <div class="skills">
+            <span class="skill">Good Communication</span>
+            <span class="skill">Creative Skills</span>
+            <span class="skill">Adaptability</span>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

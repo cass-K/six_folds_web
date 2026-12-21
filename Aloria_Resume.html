@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nadine Joy A. Aloria - Resume</title>
+
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #fff5f5;
+            font-family: Georgia, serif;
+            color: #443333;
+            line-height: 1.7;
+        }
+
+       
+        .home-header {
+            background: #713f4b;
+            text-align: center;
+            padding: 22px;
+            border-bottom: 5px solid #e9b8c5;
+        }
+
+        .back-button {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            font-family: Verdana, sans-serif;
+            font-size: 17px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            padding: 12px 25px;
+            border: 2px solid #f5cbd5;
+            border-radius: 30px;
+            transition: 0.3s ease;
+        }
+
+        .back-button:hover {
+            background: #f5cbd5;
+            color: #713f4b;
+            transform: translateY(-4px);
+            box-shadow: 0 5px 20px #e9b8c5;
+        }
+
+        /* PROFILE HeadR */
+        .profile-header {
+            background: linear-gradient(135deg, #f2cbd4, #fce8eb);
+            padding: 55px 30px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 190px;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 6px solid white;
+            box-shadow: 0 5px 20px rgba(113, 63, 75, 0.25);
+            transition: 0.4s ease;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 25px #b76e79;
+        }
+
+        .profile-header h1 {
+            color: #713f4b;
+            font-size: 36px;
+            margin-top: 18px;
+            letter-spacing: 2px;
+        }
+
+        .profile-header .subtitle {
+            color: #875765;
+            font-size: 17px;
+            margin-top: 8px;
+        }
+
+       
+        .social-links {
+            margin-top: 22px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .social-links a {
+            text-decoration: none;
+            background: #713f4b;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            background: #b76e79;
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(113, 63, 75, 0.3);
+        }
+
+    
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+
+        .section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            border-left: 6px solid #c98291;
+            box-shadow: 0 5px 15px rgba(113, 63, 75, 0.08);
+            transition: 0.3s ease;
+        }
+
+        .section:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(113, 63, 75, 0.16);
+        }
+
+        .section h2 {
+            color: #713f4b;
+            font-size: 25px;
+            margin-bottom: 18px;
+            border-bottom: 2px solid #f2cbd4;
+            padding-bottom: 10px;
+        }
+
+        .section p {
+            text-align: justify;
+        }
+
+
+        .education-card {
+            background: #fff1f3;
+            padding: 18px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            border: 1px solid #f0c4ce;
+            transition: 0.3s ease;
+        }
+
+        .education-card:hover {
+            background: #f8dce2;
+            transform: translateX(8px);
+            border-color: #b76e79;
+        }
+
+        .education-card h3 {
+            color: #a45568;
+            font-size: 17px;
+            margin-bottom: 5px;
+        }
+
+        .education-card p {
+            color: #554047;
+        }
+
+        .profile-list {
+            padding-left: 22px;
+        }
+
+        .profile-list li {
+            margin-bottom: 12px;
+            transition: 0.3s;
+        }
+
+        .profile-list li:hover {
+            color: #b76e79;
+            transform: translateX(5px);
+        }
+
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .detail-item {
+            background: #fff1f3;
+            padding: 15px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .detail-item:hover {
+            background: #f8dce2;
+            transform: scale(1.03);
+        }
+
+        .detail-item strong {
+            color: #9b5364;
+        }
+
+        
+        @media (max-width: 600px) {
+
+            .profile-header h1 {
+                font-size: 26px;
+            }
+
+            .profile-img {
+                width: 150px;
+                height: 150px;
+            }
+
+            .details-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 20px;
+            }
+
+            .section h2 {
+                font-size: 21px;
+            }
+
+            .back-button {
+                font-size: 14px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    
+    <header class="home-header">
+        <a href="home.html" class="back-button">
+            ♡  BACK TO HOME PAGE ♡
+        </a>
+    </header>
+
+    <!-- PROFILE HEADER -->
+    <header class="profile-header">
+
+        <img src="Aloria.jpg.jpg"
+             alt="Nadine Joy Aloria"
+             class="profile-img">
+
+        <h1>NADINE JOY A. ALORIA</h1>
+
+        <p class="subtitle">
+            Diploma in Computer Engineering Student
+        </p>
+
+        <div class="social-links">
+
+            <a href="https://www.facebook.com/share/1bmsrgnhkD/"
+               target="_blank" rel="noopener noreferrer">
+                ♡ Facebook
+            </a>
+
+            <a href="https://maps.app.goo.gl/6Fmg4xwX3BQV78iA7?g_st=ac"
+               target="_blank" rel="noopener noreferrer">
+                ♡ Location
+            </a>
+
+            <a href="mailto:nadenaloria@gmail.com">
+                ♡ Email Me
+            </a>
+
+        </div>
+
+    </header>
+
+    <main class="container">
+
+        
+        <section class="section">
+
+            <h2>PERSONAL INFORMATION</h2>
+
+            <div class="details-grid">
+
+                <div class="detail-item">
+                    <strong>Age:</strong> 18
+                </div>
+
+                <div class="detail-item">
+                    <strong>Date of Birth:</strong> March 24, 2008
+                </div>
+
+                <div class="detail-item">
+                    <strong>E-mail:</strong> nadenaloria@gmail.com
+                </div>
+
+                <div class="detail-item">
+                    <strong>Address:</strong> #134 District 5 Looban St., Brgy. Soro-Soro, Biñan, Laguna
+                </div>
+
+            </div>
+
+        </section>
+
+        
+        <section class="section">
+
+            <h2>CAREER OBJECTIVE</h2>
+
+            <p>
+                A motivated and dedicated Diploma in Computer Engineering
+                student seeking opportunities to gain practical work experience
+                and develop professional skills in the field of technology.
+                Eager to apply academic knowledge, enhance technical and
+                problem-solving abilities, and learn from real-world work
+                environments. Committed to continuous learning, professional
+                growth, and contributing positively to an organization while
+                preparing for future career opportunities.
+            </p>
+
+        </section>
+
+        
+        <section class="section">
+
+            <h2>PROFILE / SKILLS</h2>
+
+            <ul class="profile-list">
+
+                <li>
+                    Motivated and enthusiastic college student currently
+                    pursuing a Diploma in Computer Engineering.
+                </li>
+
+                <li>
+                    Has a strong interest in computer technology, hardware,
+                    software, and technological advancements.
+                </li>
+
+                <li>
+                    Willing to develop technical knowledge and gain hands-on
+                    experience in computer-related tasks.
+                </li>
+
+                <li>
+                    Possesses analytical and problem-solving skills, with an
+                    eagerness to learn new technologies.
+                </li>
+
+                <li>
+                    Responsible, organized, and capable of managing time
+                    and completing assigned tasks efficiently.
+                </li>
+
+                <li>
+                    Adaptable and open to learning new skills, accepting
+                    constructive feedback, and overcoming challenges.
+                </li>
+
+                <li>
+                    Demonstrates dedication, discipline, and a positive
+                    attitude toward personal and professional growth.
+                </li>
+
+                <li>
+                    Eager to gain practical work experience and apply
+                    acquired knowledge in a professional environment.
+                </li>
+
+            </ul>
+
+        </section>
+
+        <!-- EDUCATIONAL BACKGROUND -->
+        <section class="section">
+
+            <h2>EDUCATIONAL BACKGROUND</h2>
+
+            <div class="education-card">
+                <h3>♡ COLLEGE</h3>
+                <p>
+                    1st Year - Polytechnic University of the Philippines
+                    (Biñan Campus) - Present
+                </p>
+            </div>
+
+            <div class="education-card">
+                <h3>♡ SENIOR HIGH SCHOOL</h3>
+                <p>
+                    Biñan Integrated National High School - March 2026
+                </p>
+            </div>
+
+            <div class="education-card">
+                <h3>♡ JUNIOR HIGH SCHOOL</h3>
+                <p>
+                    Biñan Integrated National High School - May 2024
+                </p>
+            </div>
+
+            <div class="education-card">
+                <h3>♡ ELEMENTARY</h3>
+                <p>
+                    Soro-Soro Elementary School - March 2020
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+</body>
+</html>
